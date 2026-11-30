@@ -1,15 +1,15 @@
 # Fitness AI Connector
 
-**Talk to your Garmin data in Claude, ChatGPT and Meta Muse.**
+**Talk to your Garmin data in ChatGPT, Claude, Meta Muse, Grok, Perplexity and Mistral Vibe.**
 
-Connect your Garmin health and fitness data to Claude, ChatGPT and Meta Muse through the official Garmin Health API. Hosted remote MCP server (Streamable HTTP) with OAuth 2.0 sign-in — your Garmin password is never shared. Tools cover the daily health summary (sleep, HRV, stress, Body Battery), activities with lap and time-series analysis, original FIT files, body composition, menstrual cycle tracking, trends, workouts sent to your Garmin Connect calendar, and on-demand data refresh. Free tier available.
+Connect your Garmin health and fitness data to ChatGPT, Claude, Meta Muse, Grok, Perplexity and Mistral Vibe through the official Garmin Health API. Hosted remote MCP server (Streamable HTTP) with OAuth 2.0 sign-in — your Garmin password is never shared. Tools cover the daily health summary (sleep, HRV, stress, Body Battery), activities with lap and time-series analysis, original FIT files, body composition, menstrual cycle tracking, trends, workouts sent to your Garmin Connect calendar, and on-demand data refresh. Free tier available.
 
 🌐 Website: https://fmp.it.com/en/fitness-ai/
 
 ## How it works
 
-1. Connect the app in ChatGPT (Apps Directory), add the connector in Claude, or set it up from a chat in Meta Muse
-2. Sign in on Garmin's own page (OAuth 2.0 + PKCE) — we never see or store your password
+1. Connect the plugin in ChatGPT (Plugins), add the connector in Claude, set it up from a chat in Meta Muse, or add it as a custom connector in Grok, Perplexity or Mistral Vibe
+2. Sign in to your Fitness AI Connector account (Google, Microsoft or email), then approve access on Garmin's own page (OAuth 2.0 + PKCE) — we never see or store your Garmin password
 3. Ask questions in plain language: "How did I sleep this week?", "Show the details of my latest run", "Am I improving?"
 
 Your Garmin data syncs automatically via the Garmin Health API webhook/pull model. You can disconnect from your Garmin account settings or delete your account at any time; what is deleted and when is described in the privacy policy: https://fmp.it.com/en/fitness-ai/privacy/
@@ -50,9 +50,12 @@ Your Garmin data syncs automatically via the Garmin Health API webhook/pull mode
 
 ## Where to get it
 
-- **ChatGPT**: search "Fitness AI Connector" in the Apps Directory
+- **ChatGPT**: search "Fitness AI Connector" in Plugins
 - **Claude**: add as a custom connector — MCP endpoint: `https://garmin-mcp-nuqd.onrender.com/mcp`
 - **Meta Muse**: ask Muse in a chat to set up Fitness AI Connector — see the setup guide on the website
+- **Grok**: add as a custom connector — setup guide: https://fmp.it.com/en/fitness-ai/setup/grok/
+- **Perplexity**: add as a custom connector — setup guide: https://fmp.it.com/en/fitness-ai/setup/perplexity/
+- **Mistral Vibe**: add as a custom connector — setup guide: https://fmp.it.com/en/fitness-ai/setup/vibe/
 - Details and setup guides: https://fmp.it.com/en/fitness-ai/
 
 ## How it compares
@@ -69,7 +72,7 @@ There are several ways to connect Garmin data to AI assistants. An honest compar
 | Price | Free tier and a paid plan (see the website) | Free (self-managed) | Free |
 | Continuity risk | Contract-backed API | Breaks when Garmin changes internal auth | Breaks when Garmin changes internal auth |
 
-Self-hosted OSS is a great choice for developers who want maximum tool coverage and full local control. Fitness AI Connector is built for people who want a no-setup, no-password-sharing option that works in the ChatGPT, Claude and Meta Muse apps, backed by the Garmin Health API.
+Self-hosted OSS is a great choice for developers who want maximum tool coverage and full local control. Fitness AI Connector is built for people who want a no-setup, no-password-sharing option that works in ChatGPT, Claude, Meta Muse, Grok, Perplexity and Mistral Vibe, backed by the Garmin Health API.
 
 ## Privacy & security
 

@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.fmp-projects/fitness-ai-connector",
   "title": "Fitness AI Connector",
-  "description": "Garmin data in Claude & ChatGPT via the Garmin Health API. OAuth sign-in, no password sharing.",
+  "description": "Garmin data in ChatGPT, Claude & other AI apps via the Garmin Health API. No password sharing.",
   "websiteUrl": "https://fmp.it.com/en/fitness-ai/",
   "repository": {
     "url": "https://github.com/fmp-projects/fitness-ai-connector",
     "source": "github"
   },
-  "version": "2.0.0",
+  "version": "2.1.0",
   "remotes": [
     {
       "type": "streamable-http",
