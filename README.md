@@ -52,7 +52,7 @@ Your data syncs automatically after you sync your watch with Garmin Connect or P
 ## Where to get it
 
 - **ChatGPT**: search "Fitness AI Connector" in Plugins
-- **Claude**: add as a custom connector — MCP endpoint: `https://garmin-mcp-nuqd.onrender.com/mcp`
+- **Claude**: add as a custom connector — MCP endpoint: `https://fitness-ai.fmp.it.com/mcp`
 - **Meta Muse**: ask Muse in a chat to set up Fitness AI Connector — see the setup guide on the website
 - **Grok**: add as a custom connector — setup guide: https://fmp.it.com/en/fitness-ai/setup/grok/
 - **Perplexity**: add as a custom connector — setup guide: https://fmp.it.com/en/fitness-ai/setup/perplexity/
